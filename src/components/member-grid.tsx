@@ -37,6 +37,7 @@ type Member = {
   imageScale?: number;
   linkedin?: string;
   subtitle?: string;
+  secondarySubtitle?: string;
   badge?: string;
   tag?: string;
   tagClassName?: string;
@@ -115,6 +116,11 @@ export default function MemberGrid({ members }: MemberGridProps) {
                 {member.subtitle && (
                   <p className={`text-sm leading-6 text-slate-600 ${member.subtitleClassName ?? ""}`}>
                     {formatGreekLabel(member.subtitle)}
+                  </p>
+                )}
+                {member.secondarySubtitle && (
+                  <p className="text-sm leading-6 text-slate-600">
+                    {formatGreekLabel(member.secondarySubtitle)}
                   </p>
                 )}
               </div>

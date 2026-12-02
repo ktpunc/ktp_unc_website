@@ -47,7 +47,9 @@ const pledgeClasses = ['Alpha', 'Beta', 'Gamma', 'Delta', 'Epsilon', 'Zeta', 'Et
 const membersWithRoles = roster.map(member => ({ ...member, ...executiveByName.get(member.name) }));
 if (roster.some(member => !pledgeClasses.includes(member.class))) throw new Error('Unknown pledge class');
 const leaders = ['President', 'Vice President'].map(title => {
-  const matches = membersWithRoles.filter(member => member.title === title);
+  const matches = membersWithRoles.filter(member => title === 'Vice President'
+    ? member.title?.startsWith('Vice President')
+    : member.title === title);
   if (matches.length !== 1) throw new Error(`Expected one ${title}`);
   return matches[0];
 });
@@ -55,6 +57,10 @@ const leaderNames = new Set(leaders.map(member => member.name));
 const surname = member => member.name.trim().split(/\s+/).at(-1);
 const remainingBoard = executives.filter(member => !leaderNames.has(member.name)).map(member => ({ ...unique.get(member.name), ...member }));
 const executiveNames = new Set(executives.map(member => member.name));
+const compositeTitle = member => ({
+  'Ally Organo': 'Vice President',
+  'Annalyn Crumpton': 'Director of Membership',
+}[member.name] ?? member.title);
 const board = [remainingBoard[0], ...leaders, remainingBoard[1], ...remainingBoard.slice(2)];
 const ordered = membersWithRoles.filter(member => !executiveNames.has(member.name)).sort((a, b) =>
   pledgeClasses.indexOf(a.class) - pledgeClasses.indexOf(b.class) ||
@@ -158,10 +164,9 @@ for (const { member, slot: [x, y] } of placements) {
   const cx = x + pw / 2, cy = y + ph / 2;
   parts.push(`<g><title>${escape(member.name)}${member.title ? ` · ${escape(member.title)}` : ''}</title><defs><clipPath id="${clipId}"><ellipse cx="${cx}" cy="${cy}" rx="${pw / 2}" ry="${ph / 2}"/></clipPath></defs><image x="${x}" y="${y}" width="${pw}" height="${ph}" clip-path="url(#${clipId})" xlink:href="data:image/jpeg;base64,${photo.toString('base64')}"/><ellipse cx="${cx}" cy="${cy}" rx="${pw / 2 + 2}" ry="${ph / 2 + 2}" fill="none" stroke="${BLUE}" stroke-width="3"/></g>`);
   text(member.name.toUpperCase(), x + pw / 2, y + ph + 22, member.name.length > 20 ? 14 : 16, 'font-weight="700"');
-  if (member.title) {
-    const title = member.title.replace('Director of ', '').replace('Professional Dev.', 'Professional Development');
+  if (compositeTitle(member)) {
+    const title = compositeTitle(member).replace('Director of ', '').replace('Professional Dev.', 'Professional Development');
     text(title, x + pw / 2, y + ph + 42, title.length > 26 ? 11 : 12);
-    if (member.secondaryTitle) text('Co-Director · Community Service', x + pw / 2, y + ph + 59, 10);
   }
 }
 

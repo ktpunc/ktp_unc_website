@@ -1,0 +1,675 @@
+[
+  {
+    "name": "Zoe Ray",
+    "pledgeClass": "Iota",
+    "year": 2029,
+    "title": "Treasurer",
+    "image": "/image/zoeray.jpg",
+    "x": 1253.6363636363635,
+    "y": 95
+  },
+  {
+    "name": "Chet Allen",
+    "pledgeClass": "Theta",
+    "year": 2028,
+    "title": "President",
+    "image": "/image/chet_headshot.jpg",
+    "x": 1539.5454545454545,
+    "y": 95
+  },
+  {
+    "name": "Ally Organo",
+    "pledgeClass": "Theta",
+    "year": 2028,
+    "title": "Vice President",
+    "secondaryTitle": "Co-Director of Community Service",
+    "image": "/image/allyorgano.jpg",
+    "x": 1825.4545454545455,
+    "y": 95
+  },
+  {
+    "name": "Molly Yang",
+    "pledgeClass": "Iota",
+    "year": 2029,
+    "title": "Secretary",
+    "image": "/image/mollyyang.jpg",
+    "x": 2111.363636363636,
+    "y": 95
+  },
+  {
+    "name": "Brandon Ge",
+    "pledgeClass": "Theta",
+    "year": 2028,
+    "title": "Director of Recruitment",
+    "image": "/image/brandonge.jpg",
+    "x": 252.95454545454527,
+    "y": 445
+  },
+  {
+    "name": "Sid Arneja",
+    "pledgeClass": "Theta",
+    "year": 2028,
+    "title": "Director of Recruitment",
+    "image": "/image/sidarneja.jpg",
+    "x": 538.8636363636363,
+    "y": 445
+  },
+  {
+    "name": "Anirudh Dhawan",
+    "pledgeClass": "Theta",
+    "year": 2028,
+    "title": "Director of NME",
+    "image": "/image/anirudh.jpg",
+    "x": 824.7727272727271,
+    "y": 445
+  },
+  {
+    "name": "Austin Xu",
+    "pledgeClass": "Theta",
+    "year": 2027,
+    "title": "Director of NME",
+    "image": "/image/austinxu.jpg",
+    "x": 1110.681818181818,
+    "y": 445
+  },
+  {
+    "name": "Trisha Deepak",
+    "pledgeClass": "Iota",
+    "year": 2029,
+    "title": "Director of Social Engagement",
+    "image": "/image/trishadeepak2.jpg",
+    "x": 1396.590909090909,
+    "y": 445
+  },
+  {
+    "name": "Harsha Thayyil",
+    "pledgeClass": "Iota",
+    "year": 2029,
+    "title": "Director of DEI",
+    "image": "/image/harshathayyil.jpg",
+    "x": 1682.5,
+    "y": 445
+  },
+  {
+    "name": "Andrew Wang",
+    "pledgeClass": "Theta",
+    "year": 2027,
+    "title": "Director of Professional Dev.",
+    "image": "/image/andrewwang2.jpg",
+    "x": 1968.4090909090908,
+    "y": 445
+  },
+  {
+    "name": "Sriraam Kumar",
+    "pledgeClass": "Iota",
+    "year": 2029,
+    "title": "Director of Technical Enrichment",
+    "image": "/image/srikumar.jpg",
+    "x": 2254.318181818182,
+    "y": 445
+  },
+  {
+    "name": "Anika Moolan",
+    "pledgeClass": "Iota",
+    "year": 2029,
+    "title": "Director of Marketing",
+    "image": "/image/anikamoolan.jpg",
+    "x": 2540.227272727273,
+    "y": 445
+  },
+  {
+    "name": "Annalyn Crumpton",
+    "pledgeClass": "Iota",
+    "year": 2028,
+    "title": "Director of Membership",
+    "secondaryTitle": "Co-Director of Community Service",
+    "image": "/image/annalyncrumpton.jpg",
+    "x": 2826.136363636364,
+    "y": 445
+  },
+  {
+    "name": "Sonal Mahapatra",
+    "pledgeClass": "Iota",
+    "year": 2029,
+    "title": "Director of Chapter Standards",
+    "image": "/image/sonalmahapatra.jpg",
+    "x": 3112.045454545455,
+    "y": 445
+  },
+  {
+    "name": "Abhiraam Aremanda",
+    "pledgeClass": "Zeta",
+    "year": 2027,
+    "image": "/image/abhi.jpeg",
+    "x": 110,
+    "y": 795
+  },
+  {
+    "name": "Katie Brown",
+    "pledgeClass": "Zeta",
+    "year": 2027,
+    "image": "/image/katie.png",
+    "x": 395.90909090909093,
+    "y": 795
+  },
+  {
+    "name": "Caroline Bryan",
+    "pledgeClass": "Zeta",
+    "year": 2027,
+    "image": "/image/caroline.jpg",
+    "x": 681.8181818181819,
+    "y": 795
+  },
+  {
+    "name": "Tracy Dang",
+    "pledgeClass": "Zeta",
+    "year": 2027,
+    "image": "/image/tracy.jpeg",
+    "x": 2683.1818181818185,
+    "y": 795
+  },
+  {
+    "name": "Ari Gomez",
+    "pledgeClass": "Zeta",
+    "year": 2027,
+    "image": "/image/ari.jpeg",
+    "x": 2969.0909090909095,
+    "y": 795
+  },
+  {
+    "name": "Nithya Indlamuri",
+    "pledgeClass": "Zeta",
+    "year": 2027,
+    "image": "/image/nithya.jpeg",
+    "x": 3255.0000000000005,
+    "y": 795
+  },
+  {
+    "name": "Megha Thumma",
+    "pledgeClass": "Zeta",
+    "year": 2027,
+    "image": "/image/megha.jpeg",
+    "x": 110,
+    "y": 1145
+  },
+  {
+    "name": "Daniel Wang",
+    "pledgeClass": "Zeta",
+    "year": 2027,
+    "image": "/image/daniel.jpeg",
+    "x": 395.90909090909093,
+    "y": 1145
+  },
+  {
+    "name": "Chris Zou",
+    "pledgeClass": "Zeta",
+    "year": 2027,
+    "image": "/image/chris.jpeg",
+    "x": 681.8181818181819,
+    "y": 1145
+  },
+  {
+    "name": "Dylan Cialkowski",
+    "pledgeClass": "Eta",
+    "year": 2028,
+    "image": "/image/dylanc.jpeg",
+    "x": 967.7272727272727,
+    "y": 1145
+  },
+  {
+    "name": "Nina Dhillon",
+    "pledgeClass": "Eta",
+    "year": 2027,
+    "image": "/image/nina.jpeg",
+    "x": 2397.2727272727275,
+    "y": 1145
+  },
+  {
+    "name": "Kabir Grewal",
+    "pledgeClass": "Eta",
+    "year": 2027,
+    "image": "/image/kabirgrewal.png",
+    "x": 2683.1818181818185,
+    "y": 1145
+  },
+  {
+    "name": "John Harmon",
+    "pledgeClass": "Eta",
+    "year": 2028,
+    "image": "/image/john.jpeg",
+    "x": 2969.0909090909095,
+    "y": 1145
+  },
+  {
+    "name": "Andy Huoy",
+    "pledgeClass": "Eta",
+    "year": 2027,
+    "image": "/image/andy.jpeg",
+    "x": 3255.0000000000005,
+    "y": 1145
+  },
+  {
+    "name": "Maeve Lee",
+    "pledgeClass": "Eta",
+    "year": 2027,
+    "image": "/image/maeve.jpeg",
+    "x": 109.99999999999977,
+    "y": 1495
+  },
+  {
+    "name": "Arsh Madhani",
+    "pledgeClass": "Eta",
+    "year": 2027,
+    "image": "/image/arsh.jpeg",
+    "x": 395.9090909090907,
+    "y": 1495
+  },
+  {
+    "name": "Duncan Moore",
+    "pledgeClass": "Eta",
+    "year": 2027,
+    "image": "/image/duncan.jpeg",
+    "x": 681.8181818181816,
+    "y": 1495
+  },
+  {
+    "name": "Rucha Padhye",
+    "pledgeClass": "Eta",
+    "year": 2028,
+    "image": "/image/rucha.jpeg",
+    "x": 967.7272727272725,
+    "y": 1495
+  },
+  {
+    "name": "Anish Patel",
+    "pledgeClass": "Eta",
+    "year": 2028,
+    "image": "/image/anishp.jpeg",
+    "x": 1253.6363636363635,
+    "y": 1495
+  },
+  {
+    "name": "Sidney Ross",
+    "pledgeClass": "Eta",
+    "year": 2027,
+    "image": "/image/sidney.jpeg",
+    "x": 1539.5454545454545,
+    "y": 1495
+  },
+  {
+    "name": "Asthav Sagar",
+    "pledgeClass": "Eta",
+    "year": 2028,
+    "image": "/image/asthav.jpeg",
+    "x": 1825.4545454545453,
+    "y": 1495
+  },
+  {
+    "name": "Liliana Silva",
+    "pledgeClass": "Eta",
+    "year": 2027,
+    "image": "/image/liliana.jpeg",
+    "x": 2111.363636363636,
+    "y": 1495
+  },
+  {
+    "name": "Yewon Song",
+    "pledgeClass": "Eta",
+    "year": 2028,
+    "image": "/image/yewon.jpeg",
+    "x": 2397.272727272727,
+    "y": 1495
+  },
+  {
+    "name": "Talia Spaulding",
+    "pledgeClass": "Eta",
+    "year": 2027,
+    "image": "/image/talia.jpeg",
+    "x": 2683.181818181818,
+    "y": 1495
+  },
+  {
+    "name": "Anton Sun",
+    "pledgeClass": "Eta",
+    "year": 2027,
+    "image": "/image/anton.jpeg",
+    "x": 2969.090909090909,
+    "y": 1495
+  },
+  {
+    "name": "Anish Voota",
+    "pledgeClass": "Eta",
+    "year": 2028,
+    "image": "/image/anishv.jpeg",
+    "x": 3255,
+    "y": 1495
+  },
+  {
+    "name": "Ben Yang",
+    "pledgeClass": "Eta",
+    "year": 2028,
+    "image": "/image/ben.jpeg",
+    "x": 109.99999999999977,
+    "y": 1845
+  },
+  {
+    "name": "Jason Charwin",
+    "pledgeClass": "Theta",
+    "year": 2028,
+    "image": "/image/jasoncharwin.jpg",
+    "x": 395.9090909090907,
+    "y": 1845
+  },
+  {
+    "name": "Bettina George",
+    "pledgeClass": "Theta",
+    "year": 2027,
+    "image": "/image/bettinageorge.jpg",
+    "x": 681.8181818181816,
+    "y": 1845
+  },
+  {
+    "name": "Brandon Henderson",
+    "pledgeClass": "Theta",
+    "year": 2027,
+    "image": "/image/brandonhenderson.jpg",
+    "x": 967.7272727272725,
+    "y": 1845
+  },
+  {
+    "name": "Jordan Jemsek",
+    "pledgeClass": "Theta",
+    "year": 2027,
+    "image": "/image/jordanjemsek.jpg",
+    "x": 1253.6363636363635,
+    "y": 1845
+  },
+  {
+    "name": "Akshara Kolipaka",
+    "pledgeClass": "Theta",
+    "year": 2027,
+    "image": "/image/aksharakolipaka-updated.jpg",
+    "x": 1539.5454545454545,
+    "y": 1845
+  },
+  {
+    "name": "Vibhas Nair",
+    "pledgeClass": "Theta",
+    "year": 2027,
+    "image": "/image/vibhasnair.jpg",
+    "x": 1825.4545454545453,
+    "y": 1845
+  },
+  {
+    "name": "Neelasha Panda",
+    "pledgeClass": "Theta",
+    "year": 2028,
+    "image": "/image/neelashapanda.jpg",
+    "x": 2111.363636363636,
+    "y": 1845
+  },
+  {
+    "name": "Jack Panning",
+    "pledgeClass": "Theta",
+    "year": 2028,
+    "image": "/image/jackpanning.jpg",
+    "x": 2397.272727272727,
+    "y": 1845
+  },
+  {
+    "name": "Anna Pham",
+    "pledgeClass": "Theta",
+    "year": 2028,
+    "image": "/image/annapham.jpg",
+    "x": 2683.181818181818,
+    "y": 1845
+  },
+  {
+    "name": "Shruthi Ramireddy",
+    "pledgeClass": "Theta",
+    "year": 2028,
+    "image": "/image/shruthiramireddy.jpg",
+    "x": 2969.090909090909,
+    "y": 1845
+  },
+  {
+    "name": "Adithi Srikrishna",
+    "pledgeClass": "Theta",
+    "year": 2028,
+    "image": "/image/adithisrikrishna.jpg",
+    "x": 3255,
+    "y": 1845
+  },
+  {
+    "name": "Vivek Indlamuri",
+    "pledgeClass": "Iota",
+    "year": 2029,
+    "image": "/image/vivekindlamuri.jpg",
+    "x": 109.99999999999977,
+    "y": 2195
+  },
+  {
+    "name": "Samuel Jiang",
+    "pledgeClass": "Iota",
+    "year": 2029,
+    "image": "/image/samueljiang.jpg",
+    "x": 395.9090909090907,
+    "y": 2195
+  },
+  {
+    "name": "Agastya Maheshwari",
+    "pledgeClass": "Iota",
+    "year": 2029,
+    "image": "/image/agastyamaheshwari.jpg",
+    "x": 681.8181818181816,
+    "y": 2195
+  },
+  {
+    "name": "Douglas Parker",
+    "pledgeClass": "Iota",
+    "year": 2028,
+    "image": "/image/douglasparker.jpg",
+    "x": 967.7272727272725,
+    "y": 2195
+  },
+  {
+    "name": "Vihan Patil",
+    "pledgeClass": "Iota",
+    "year": 2028,
+    "image": "/image/vihanpatil.jpg",
+    "x": 1253.6363636363635,
+    "y": 2195
+  },
+  {
+    "name": "Avneesh Tamhankar",
+    "pledgeClass": "Iota",
+    "year": 2029,
+    "image": "/image/avneeshtamhankar.jpg",
+    "x": 1539.5454545454545,
+    "y": 2195
+  },
+  {
+    "name": "Rithanya Venkatesh",
+    "pledgeClass": "Iota",
+    "year": 2029,
+    "image": "/image/rithanyavenkatesh.jpg",
+    "x": 1825.4545454545453,
+    "y": 2195
+  },
+  {
+    "name": "Anthony Wang",
+    "pledgeClass": "Iota",
+    "year": 2028,
+    "image": "/image/anthonywang.jpg",
+    "x": 2111.363636363636,
+    "y": 2195
+  },
+  {
+    "name": "Amogh Belur",
+    "pledgeClass": "Kappa",
+    "year": 2029,
+    "image": "/image/amoghbelur.jpg",
+    "x": 2397.272727272727,
+    "y": 2195
+  },
+  {
+    "name": "Arjun Bhonsle",
+    "pledgeClass": "Kappa",
+    "year": 2029,
+    "image": "/image/arjunbhonsle.jpg",
+    "x": 2683.181818181818,
+    "y": 2195
+  },
+  {
+    "name": "Dao Bui",
+    "pledgeClass": "Kappa",
+    "year": 2029,
+    "image": "/image/daobui.jpg",
+    "x": 2969.090909090909,
+    "y": 2195
+  },
+  {
+    "name": "Sravya Chebrolu",
+    "pledgeClass": "Kappa",
+    "year": 2029,
+    "image": "/image/sravyachebrolu.jpg",
+    "x": 3255,
+    "y": 2195
+  },
+  {
+    "name": "Milena Chiavegatto",
+    "pledgeClass": "Kappa",
+    "year": 2029,
+    "image": "/image/milenachiavegatto.jpg",
+    "x": 109.99999999999977,
+    "y": 2545
+  },
+  {
+    "name": "Tanish Dongre",
+    "pledgeClass": "Kappa",
+    "year": 2029,
+    "image": "/image/tanishdongre.jpg",
+    "x": 395.9090909090907,
+    "y": 2545
+  },
+  {
+    "name": "Gabriel Great",
+    "pledgeClass": "Kappa",
+    "year": 2028,
+    "image": "/image/gabrielgreat.jpg",
+    "x": 681.8181818181816,
+    "y": 2545
+  },
+  {
+    "name": "Vohn Jacquez",
+    "pledgeClass": "Kappa",
+    "year": 2028,
+    "image": "/image/vohnjacquez.jpg",
+    "x": 967.7272727272725,
+    "y": 2545
+  },
+  {
+    "name": "Hye-Rynn Jeong",
+    "pledgeClass": "Kappa",
+    "year": 2028,
+    "image": "/image/hyerynnjeong.jpg",
+    "x": 1253.6363636363635,
+    "y": 2545
+  },
+  {
+    "name": "Luke Kelly",
+    "pledgeClass": "Kappa",
+    "year": 2028,
+    "image": "/image/lukekelly.jpg",
+    "x": 1539.5454545454545,
+    "y": 2545
+  },
+  {
+    "name": "Yuxuan Li",
+    "pledgeClass": "Kappa",
+    "year": 2029,
+    "image": "/image/yuxuanli.jpg",
+    "x": 1825.4545454545453,
+    "y": 2545
+  },
+  {
+    "name": "Zain Malik",
+    "pledgeClass": "Kappa",
+    "year": 2028,
+    "image": "/image/zainmalik.jpg",
+    "x": 2111.363636363636,
+    "y": 2545
+  },
+  {
+    "name": "Hriday Muthukrishnan",
+    "pledgeClass": "Kappa",
+    "year": 2029,
+    "image": "/image/hridaymuthukrishnan.jpg",
+    "x": 2397.272727272727,
+    "y": 2545
+  },
+  {
+    "name": "Rhythanyaa Nagaraja",
+    "pledgeClass": "Kappa",
+    "year": 2029,
+    "image": "/image/rhythanyaanagaraja.jpg",
+    "x": 2683.181818181818,
+    "y": 2545
+  },
+  {
+    "name": "Aditi Rai",
+    "pledgeClass": "Kappa",
+    "year": 2028,
+    "image": "/image/aditirai.jpg",
+    "x": 2969.090909090909,
+    "y": 2545
+  },
+  {
+    "name": "Eshaan Raj",
+    "pledgeClass": "Kappa",
+    "year": 2029,
+    "image": "/image/eshaanraj.jpg",
+    "x": 3255,
+    "y": 2545
+  },
+  {
+    "name": "Ayush Sagar",
+    "pledgeClass": "Kappa",
+    "year": 2029,
+    "image": "/image/ayushsagar.jpg",
+    "x": 1110.681818181818,
+    "y": 2895
+  },
+  {
+    "name": "Fernando Sanchez",
+    "pledgeClass": "Kappa",
+    "year": 2029,
+    "image": "/image/fernandosanchez.jpg",
+    "x": 1396.590909090909,
+    "y": 2895
+  },
+  {
+    "name": "Katie Shang",
+    "pledgeClass": "Kappa",
+    "year": 2029,
+    "image": "/image/katieshang.png",
+    "x": 1682.5,
+    "y": 2895
+  },
+  {
+    "name": "Suhani Tailor",
+    "pledgeClass": "Kappa",
+    "year": 2028,
+    "image": "/image/suhanitailor.jpg",
+    "x": 1968.4090909090908,
+    "y": 2895
+  },
+  {
+    "name": "Aarna Upadhyaya",
+    "pledgeClass": "Kappa",
+    "year": 2029,
+    "image": "/image/aarnaupadhyaya.jpg",
+    "x": 2254.318181818182,
+    "y": 2895
+  }
+]

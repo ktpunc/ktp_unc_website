@@ -2,6 +2,10 @@
 
 import dynamic from "next/dynamic";
 
+const FullChapter = dynamic(() => import("./full-chapter"), {
+  loading: () => <MembersPanelFallback />,
+});
+
 const ExecutiveBoard = dynamic(() => import("./executive_board"), {
   loading: () => <MembersPanelFallback />,
 });
@@ -34,6 +38,7 @@ function MembersPanelFallback() {
 }
 
 export type MembersTabId =
+  | "Full Chapter"
   | "Executive Board"
   | "Class of 2027"
   | "Class of 2028"
@@ -43,6 +48,7 @@ export type MembersTabId =
 export function MembersTabPanels({ active }: { active: MembersTabId }) {
   return (
     <>
+      {active === "Full Chapter" && <FullChapter />}
       {active === "Executive Board" && <ExecutiveBoard />}
       {active === "Class of 2027" && <Class2027 />}
       {active === "Class of 2028" && <Class2028 />}

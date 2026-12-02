@@ -167,7 +167,7 @@ const class_2029: ClassMember[] = [
   {
     "name": "Trisha Deepak",
     "linkedin": "https://www.linkedin.com/in/trisha-deepak/",
-    "image": "/image/trishadeepak.jpg",
+    "image": "/image/trishadeepak2.jpg",
     "imagePosition": "center 45%",
     "class": "Iota"
   },

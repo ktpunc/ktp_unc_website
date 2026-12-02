@@ -4,6 +4,7 @@ import { MembersTabPanels, type MembersTabId } from "./members-tab-panels";
 import { useState } from "react";
 
 const tabs: MembersTabId[] = [
+  "Full Chapter",
   "Executive Board",
   "Class of 2027",
   "Class of 2028",
@@ -28,7 +29,7 @@ export default function MembersPage() {
         <div className="mx-auto max-w-[96rem] px-4 sm:px-6">
           <div className="surface-hover-glow mx-auto w-full max-w-fit rounded-[1.75rem] border border-slate-200 bg-white px-3 py-3 shadow-[0_18px_44px_rgba(15,23,42,0.06)]">
             <p className="mb-3 text-center text-[0.7rem] font-semibold uppercase tracking-[0.2em] text-slate-400">
-              Browse By Class
+              Browse the Chapter
             </p>
             <nav className="mx-auto w-full overflow-x-auto rounded-full bg-slate-50 p-1.5 ring-1 ring-slate-200/80 [-ms-overflow-style:none] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
               <div className="flex min-w-max items-center gap-1">

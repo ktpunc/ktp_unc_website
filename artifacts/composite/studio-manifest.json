@@ -1,0 +1,576 @@
+[
+  {
+    "name": "Zoe Ray",
+    "original": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\public\\image\\zoeray.jpg",
+    "input": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-inputs\\zoeray.jpg",
+    "output": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-relit-headshots\\zoeray.png",
+    "complete": true
+  },
+  {
+    "name": "Chet Allen",
+    "original": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\public\\image\\chet_headshot.jpg",
+    "input": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-inputs\\chet_headshot.jpg",
+    "output": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-relit-headshots\\chet_headshot.png",
+    "complete": true
+  },
+  {
+    "name": "Ally Organo",
+    "original": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\public\\image\\allyorgano.jpg",
+    "input": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-inputs\\allyorgano.jpg",
+    "output": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-relit-headshots\\allyorgano.png",
+    "complete": true
+  },
+  {
+    "name": "Molly Yang",
+    "original": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\public\\image\\mollyyang.jpg",
+    "input": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-inputs\\mollyyang.jpg",
+    "output": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-relit-headshots\\mollyyang.png",
+    "complete": true
+  },
+  {
+    "name": "Brandon Ge",
+    "original": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\public\\image\\brandonge.jpg",
+    "input": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-inputs\\brandonge.jpg",
+    "output": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-relit-headshots\\brandonge.png",
+    "complete": true
+  },
+  {
+    "name": "Sid Arneja",
+    "original": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\public\\image\\sidarneja.jpg",
+    "input": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-inputs\\sidarneja.jpg",
+    "output": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-relit-headshots\\sidarneja.png",
+    "complete": true
+  },
+  {
+    "name": "Anirudh Dhawan",
+    "original": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\public\\image\\anirudh.jpg",
+    "input": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-inputs\\anirudh.jpg",
+    "output": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-relit-headshots\\anirudh.png",
+    "complete": true
+  },
+  {
+    "name": "Austin Xu",
+    "original": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\public\\image\\austinxu.jpg",
+    "input": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-inputs\\austinxu.jpg",
+    "output": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-relit-headshots\\austinxu.png",
+    "complete": true
+  },
+  {
+    "name": "Trisha Deepak",
+    "original": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\public\\image\\trishadeepak2.jpg",
+    "input": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-inputs\\trishadeepak2.jpg",
+    "output": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-relit-headshots\\trishadeepak2.png",
+    "complete": true
+  },
+  {
+    "name": "Harsha Thayyil",
+    "original": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\public\\image\\harshathayyil.jpg",
+    "input": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-inputs\\harshathayyil.jpg",
+    "output": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-relit-headshots\\harshathayyil.png",
+    "complete": true
+  },
+  {
+    "name": "Andrew Wang",
+    "original": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\public\\image\\andrewwang2.jpg",
+    "input": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-inputs\\andrewwang2.jpg",
+    "output": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-relit-headshots\\andrewwang2.png",
+    "complete": true
+  },
+  {
+    "name": "Sriraam Kumar",
+    "original": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\public\\image\\srikumar.jpg",
+    "input": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-inputs\\srikumar.jpg",
+    "output": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-relit-headshots\\srikumar.png",
+    "complete": true
+  },
+  {
+    "name": "Anika Moolan",
+    "original": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\public\\image\\anikamoolan.jpg",
+    "input": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-inputs\\anikamoolan.jpg",
+    "output": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-relit-headshots\\anikamoolan.png",
+    "complete": true
+  },
+  {
+    "name": "Annalyn Crumpton",
+    "original": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\public\\image\\annalyncrumpton.jpg",
+    "input": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-inputs\\annalyncrumpton.jpg",
+    "output": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-relit-headshots\\annalyncrumpton.png",
+    "complete": true
+  },
+  {
+    "name": "Sonal Mahapatra",
+    "original": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\public\\image\\sonalmahapatra.jpg",
+    "input": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-inputs\\sonalmahapatra.jpg",
+    "output": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-relit-headshots\\sonalmahapatra.png",
+    "complete": true
+  },
+  {
+    "name": "Abhiraam Aremanda",
+    "original": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\public\\image\\abhi.jpeg",
+    "input": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-inputs\\abhi.jpg",
+    "output": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-relit-headshots\\abhi.png",
+    "complete": true
+  },
+  {
+    "name": "Katie Brown",
+    "original": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\public\\image\\katie.png",
+    "input": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-inputs\\katie.jpg",
+    "output": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-relit-headshots\\katie.png",
+    "complete": true
+  },
+  {
+    "name": "Caroline Bryan",
+    "original": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\public\\image\\caroline.jpg",
+    "input": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-inputs\\caroline.jpg",
+    "output": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-relit-headshots\\caroline.png",
+    "complete": true
+  },
+  {
+    "name": "Tracy Dang",
+    "original": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\public\\image\\tracy.jpeg",
+    "input": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-inputs\\tracy.jpg",
+    "output": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-relit-headshots\\tracy.png",
+    "complete": true
+  },
+  {
+    "name": "Ari Gomez",
+    "original": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\public\\image\\ari.jpeg",
+    "input": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-inputs\\ari.jpg",
+    "output": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-relit-headshots\\ari.png",
+    "complete": true
+  },
+  {
+    "name": "Nithya Indlamuri",
+    "original": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\public\\image\\nithya.jpeg",
+    "input": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-inputs\\nithya.jpg",
+    "output": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-relit-headshots\\nithya.png",
+    "complete": true
+  },
+  {
+    "name": "Megha Thumma",
+    "original": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\public\\image\\megha.jpeg",
+    "input": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-inputs\\megha.jpg",
+    "output": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-relit-headshots\\megha.png",
+    "complete": true
+  },
+  {
+    "name": "Daniel Wang",
+    "original": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\public\\image\\daniel.jpeg",
+    "input": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-inputs\\daniel.jpg",
+    "output": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-relit-headshots\\daniel.png",
+    "complete": true
+  },
+  {
+    "name": "Chris Zou",
+    "original": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\public\\image\\chris.jpeg",
+    "input": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-inputs\\chris.jpg",
+    "output": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-relit-headshots\\chris.png",
+    "complete": true
+  },
+  {
+    "name": "Dylan Cialkowski",
+    "original": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\public\\image\\dylanc.jpeg",
+    "input": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-inputs\\dylanc.jpg",
+    "output": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-relit-headshots\\dylanc.png",
+    "complete": true
+  },
+  {
+    "name": "Nina Dhillon",
+    "original": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\public\\image\\nina.jpeg",
+    "input": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-inputs\\nina.jpg",
+    "output": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-relit-headshots\\nina.png",
+    "complete": true
+  },
+  {
+    "name": "Kabir Grewal",
+    "original": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\public\\image\\kabirgrewal.png",
+    "input": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-inputs\\kabirgrewal.jpg",
+    "output": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-relit-headshots\\kabirgrewal.png",
+    "complete": true
+  },
+  {
+    "name": "John Harmon",
+    "original": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\public\\image\\john.jpeg",
+    "input": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-inputs\\john.jpg",
+    "output": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-relit-headshots\\john.png",
+    "complete": true
+  },
+  {
+    "name": "Andy Huoy",
+    "original": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\public\\image\\andy.jpeg",
+    "input": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-inputs\\andy.jpg",
+    "output": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-relit-headshots\\andy.png",
+    "complete": true
+  },
+  {
+    "name": "Maeve Lee",
+    "original": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\public\\image\\maeve.jpeg",
+    "input": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-inputs\\maeve.jpg",
+    "output": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-relit-headshots\\maeve.png",
+    "complete": true
+  },
+  {
+    "name": "Arsh Madhani",
+    "original": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\public\\image\\arsh.jpeg",
+    "input": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-inputs\\arsh.jpg",
+    "output": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-relit-headshots\\arsh.png",
+    "complete": true
+  },
+  {
+    "name": "Duncan Moore",
+    "original": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\public\\image\\duncan.jpeg",
+    "input": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-inputs\\duncan.jpg",
+    "output": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-relit-headshots\\duncan.png",
+    "complete": true
+  },
+  {
+    "name": "Rucha Padhye",
+    "original": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\public\\image\\rucha.jpeg",
+    "input": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-inputs\\rucha.jpg",
+    "output": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-relit-headshots\\rucha.png",
+    "complete": true
+  },
+  {
+    "name": "Anish Patel",
+    "original": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\public\\image\\anishp.jpeg",
+    "input": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-inputs\\anishp.jpg",
+    "output": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-relit-headshots\\anishp.png",
+    "complete": true
+  },
+  {
+    "name": "Sidney Ross",
+    "original": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\public\\image\\sidney.jpeg",
+    "input": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-inputs\\sidney.jpg",
+    "output": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-relit-headshots\\sidney.png",
+    "complete": true
+  },
+  {
+    "name": "Asthav Sagar",
+    "original": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\public\\image\\asthav.jpeg",
+    "input": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-inputs\\asthav.jpg",
+    "output": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-relit-headshots\\asthav.png",
+    "complete": true
+  },
+  {
+    "name": "Liliana Silva",
+    "original": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\public\\image\\liliana.jpeg",
+    "input": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-inputs\\liliana.jpg",
+    "output": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-relit-headshots\\liliana.png",
+    "complete": true
+  },
+  {
+    "name": "Yewon Song",
+    "original": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\public\\image\\yewon.jpeg",
+    "input": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-inputs\\yewon.jpg",
+    "output": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-relit-headshots\\yewon.png",
+    "complete": true
+  },
+  {
+    "name": "Talia Spaulding",
+    "original": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\public\\image\\talia.jpeg",
+    "input": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-inputs\\talia.jpg",
+    "output": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-relit-headshots\\talia.png",
+    "complete": true
+  },
+  {
+    "name": "Anton Sun",
+    "original": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\public\\image\\anton.jpeg",
+    "input": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-inputs\\anton.jpg",
+    "output": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-relit-headshots\\anton.png",
+    "complete": true
+  },
+  {
+    "name": "Anish Voota",
+    "original": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\public\\image\\anishv.jpeg",
+    "input": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-inputs\\anishv.jpg",
+    "output": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-relit-headshots\\anishv.png",
+    "complete": true
+  },
+  {
+    "name": "Ben Yang",
+    "original": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\public\\image\\ben.jpeg",
+    "input": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-inputs\\ben.jpg",
+    "output": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-relit-headshots\\ben.png",
+    "complete": true
+  },
+  {
+    "name": "Jason Charwin",
+    "original": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\public\\image\\jasoncharwin.jpg",
+    "input": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-inputs\\jasoncharwin.jpg",
+    "output": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-relit-headshots\\jasoncharwin.png",
+    "complete": true
+  },
+  {
+    "name": "Bettina George",
+    "original": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\public\\image\\bettinageorge.jpg",
+    "input": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-inputs\\bettinageorge.jpg",
+    "output": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-relit-headshots\\bettinageorge.png",
+    "complete": true
+  },
+  {
+    "name": "Brandon Henderson",
+    "original": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\public\\image\\brandonhenderson.jpg",
+    "input": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-inputs\\brandonhenderson.jpg",
+    "output": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-relit-headshots\\brandonhenderson.png",
+    "complete": true
+  },
+  {
+    "name": "Jordan Jemsek",
+    "original": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\public\\image\\jordanjemsek.jpg",
+    "input": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-inputs\\jordanjemsek.jpg",
+    "output": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-relit-headshots\\jordanjemsek.png",
+    "complete": true
+  },
+  {
+    "name": "Akshara Kolipaka",
+    "original": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\public\\image\\aksharakolipaka-updated.jpg",
+    "input": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-inputs\\aksharakolipaka-updated.jpg",
+    "output": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-relit-headshots\\aksharakolipaka-updated.png",
+    "complete": true
+  },
+  {
+    "name": "Vibhas Nair",
+    "original": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\public\\image\\vibhasnair.jpg",
+    "input": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-inputs\\vibhasnair.jpg",
+    "output": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-relit-headshots\\vibhasnair.png",
+    "complete": true
+  },
+  {
+    "name": "Neelasha Panda",
+    "original": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\public\\image\\neelashapanda.jpg",
+    "input": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-inputs\\neelashapanda.jpg",
+    "output": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-relit-headshots\\neelashapanda.png",
+    "complete": true
+  },
+  {
+    "name": "Jack Panning",
+    "original": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\public\\image\\jackpanning.jpg",
+    "input": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-inputs\\jackpanning.jpg",
+    "output": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-relit-headshots\\jackpanning.png",
+    "complete": true
+  },
+  {
+    "name": "Anna Pham",
+    "original": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\public\\image\\annapham.jpg",
+    "input": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-inputs\\annapham.jpg",
+    "output": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-relit-headshots\\annapham.png",
+    "complete": true
+  },
+  {
+    "name": "Shruthi Ramireddy",
+    "original": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\public\\image\\shruthiramireddy.jpg",
+    "input": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-inputs\\shruthiramireddy.jpg",
+    "output": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-relit-headshots\\shruthiramireddy.png",
+    "complete": true
+  },
+  {
+    "name": "Adithi Srikrishna",
+    "original": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\public\\image\\adithisrikrishna.jpg",
+    "input": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-inputs\\adithisrikrishna.jpg",
+    "output": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-relit-headshots\\adithisrikrishna.png",
+    "complete": true
+  },
+  {
+    "name": "Vivek Indlamuri",
+    "original": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\public\\image\\vivekindlamuri.jpg",
+    "input": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-inputs\\vivekindlamuri.jpg",
+    "output": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-relit-headshots\\vivekindlamuri.png",
+    "complete": true
+  },
+  {
+    "name": "Samuel Jiang",
+    "original": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\public\\image\\samueljiang.jpg",
+    "input": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-inputs\\samueljiang.jpg",
+    "output": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-relit-headshots\\samueljiang.png",
+    "complete": true
+  },
+  {
+    "name": "Agastya Maheshwari",
+    "original": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\public\\image\\agastyamaheshwari.jpg",
+    "input": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-inputs\\agastyamaheshwari.jpg",
+    "output": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-relit-headshots\\agastyamaheshwari.png",
+    "complete": true
+  },
+  {
+    "name": "Douglas Parker",
+    "original": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\public\\image\\douglasparker.jpg",
+    "input": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-inputs\\douglasparker.jpg",
+    "output": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-relit-headshots\\douglasparker.png",
+    "complete": true
+  },
+  {
+    "name": "Vihan Patil",
+    "original": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\public\\image\\vihanpatil.jpg",
+    "input": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-inputs\\vihanpatil.jpg",
+    "output": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-relit-headshots\\vihanpatil.png",
+    "complete": true
+  },
+  {
+    "name": "Avneesh Tamhankar",
+    "original": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\public\\image\\avneeshtamhankar.jpg",
+    "input": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-inputs\\avneeshtamhankar.jpg",
+    "output": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-relit-headshots\\avneeshtamhankar.png",
+    "complete": true
+  },
+  {
+    "name": "Rithanya Venkatesh",
+    "original": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\public\\image\\rithanyavenkatesh.jpg",
+    "input": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-inputs\\rithanyavenkatesh.jpg",
+    "output": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-relit-headshots\\rithanyavenkatesh.png",
+    "complete": true
+  },
+  {
+    "name": "Anthony Wang",
+    "original": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\public\\image\\anthonywang.jpg",
+    "input": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-inputs\\anthonywang.jpg",
+    "output": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-relit-headshots\\anthonywang.png",
+    "complete": true
+  },
+  {
+    "name": "Amogh Belur",
+    "original": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\public\\image\\amoghbelur.jpg",
+    "input": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-inputs\\amoghbelur.jpg",
+    "output": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-relit-headshots\\amoghbelur.png",
+    "complete": true
+  },
+  {
+    "name": "Arjun Bhonsle",
+    "original": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\public\\image\\arjunbhonsle.jpg",
+    "input": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-inputs\\arjunbhonsle.jpg",
+    "output": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-relit-headshots\\arjunbhonsle.png",
+    "complete": true
+  },
+  {
+    "name": "Dao Bui",
+    "original": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\public\\image\\daobui.jpg",
+    "input": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-inputs\\daobui.jpg",
+    "output": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-relit-headshots\\daobui.png",
+    "complete": true
+  },
+  {
+    "name": "Sravya Chebrolu",
+    "original": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\public\\image\\sravyachebrolu.jpg",
+    "input": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-inputs\\sravyachebrolu.jpg",
+    "output": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-relit-headshots\\sravyachebrolu.png",
+    "complete": true
+  },
+  {
+    "name": "Milena Chiavegatto",
+    "original": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\public\\image\\milenachiavegatto.jpg",
+    "input": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-inputs\\milenachiavegatto.jpg",
+    "output": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-relit-headshots\\milenachiavegatto.png",
+    "complete": true
+  },
+  {
+    "name": "Tanish Dongre",
+    "original": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\public\\image\\tanishdongre.jpg",
+    "input": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-inputs\\tanishdongre.jpg",
+    "output": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-relit-headshots\\tanishdongre.png",
+    "complete": true
+  },
+  {
+    "name": "Gabriel Great",
+    "original": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\public\\image\\gabrielgreat.jpg",
+    "input": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-inputs\\gabrielgreat.jpg",
+    "output": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-relit-headshots\\gabrielgreat.png",
+    "complete": true
+  },
+  {
+    "name": "Vohn Jacquez",
+    "original": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\public\\image\\vohnjacquez.jpg",
+    "input": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-inputs\\vohnjacquez.jpg",
+    "output": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-relit-headshots\\vohnjacquez.png",
+    "complete": true
+  },
+  {
+    "name": "Hye-Rynn Jeong",
+    "original": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\public\\image\\hyerynnjeong.jpg",
+    "input": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-inputs\\hyerynnjeong.jpg",
+    "output": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-relit-headshots\\hyerynnjeong.png",
+    "complete": true
+  },
+  {
+    "name": "Luke Kelly",
+    "original": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\public\\image\\lukekelly.jpg",
+    "input": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-inputs\\lukekelly.jpg",
+    "output": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-relit-headshots\\lukekelly.png",
+    "complete": true
+  },
+  {
+    "name": "Yuxuan Li",
+    "original": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\public\\image\\yuxuanli.jpg",
+    "input": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-inputs\\yuxuanli.jpg",
+    "output": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-relit-headshots\\yuxuanli.png",
+    "complete": true
+  },
+  {
+    "name": "Zain Malik",
+    "original": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\public\\image\\zainmalik.jpg",
+    "input": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-inputs\\zainmalik.jpg",
+    "output": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-relit-headshots\\zainmalik.png",
+    "complete": true
+  },
+  {
+    "name": "Hriday Muthukrishnan",
+    "original": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\public\\image\\hridaymuthukrishnan.jpg",
+    "input": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-inputs\\hridaymuthukrishnan.jpg",
+    "output": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-relit-headshots\\hridaymuthukrishnan.png",
+    "complete": true
+  },
+  {
+    "name": "Rhythanyaa Nagaraja",
+    "original": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\public\\image\\rhythanyaanagaraja.jpg",
+    "input": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-inputs\\rhythanyaanagaraja.jpg",
+    "output": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-relit-headshots\\rhythanyaanagaraja.png",
+    "complete": true
+  },
+  {
+    "name": "Aditi Rai",
+    "original": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\public\\image\\aditirai.jpg",
+    "input": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-inputs\\aditirai.jpg",
+    "output": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-relit-headshots\\aditirai.png",
+    "complete": true
+  },
+  {
+    "name": "Eshaan Raj",
+    "original": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\public\\image\\eshaanraj.jpg",
+    "input": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-inputs\\eshaanraj.jpg",
+    "output": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-relit-headshots\\eshaanraj.png",
+    "complete": true
+  },
+  {
+    "name": "Ayush Sagar",
+    "original": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\public\\image\\ayushsagar.jpg",
+    "input": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-inputs\\ayushsagar.jpg",
+    "output": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-relit-headshots\\ayushsagar.png",
+    "complete": true
+  },
+  {
+    "name": "Fernando Sanchez",
+    "original": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\public\\image\\fernandosanchez.jpg",
+    "input": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-inputs\\fernandosanchez.jpg",
+    "output": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-relit-headshots\\fernandosanchez.png",
+    "complete": true
+  },
+  {
+    "name": "Katie Shang",
+    "original": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\public\\image\\katieshang.png",
+    "input": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-inputs\\katieshang.jpg",
+    "output": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-relit-headshots\\katieshang.png",
+    "complete": true
+  },
+  {
+    "name": "Suhani Tailor",
+    "original": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\public\\image\\suhanitailor.jpg",
+    "input": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-inputs\\suhanitailor.jpg",
+    "output": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-relit-headshots\\suhanitailor.png",
+    "complete": true
+  },
+  {
+    "name": "Aarna Upadhyaya",
+    "original": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\public\\image\\aarnaupadhyaya.jpg",
+    "input": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-inputs\\aarnaupadhyaya.jpg",
+    "output": "C:\\Users\\cheta\\Desktop\\ktpwebsite\\ktp_unc_website\\artifacts\\composite\\studio-relit-headshots\\aarnaupadhyaya.png",
+    "complete": true
+  }
+]

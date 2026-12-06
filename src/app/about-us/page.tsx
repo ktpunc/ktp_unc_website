@@ -10,10 +10,10 @@ export default function AboutPage() {
     <TooltipProvider delayDuration={200}>
       <Navbar />
       <PageHero
-        eyebrow="About KTP"
-        title="A professional tech community built at Carolina."
-        description="KTP brings together students who care about building strong careers, stronger friendships, and a lasting network in tech."
-        image="/image/tower.jpg"
+        eyebrow="Eta Chapter"
+        title="About Kappa Theta Pi at UNC"
+        description="KTP was founded in 2012 as the country's first professional technology fraternity. We're its chapter at UNC-Chapel Hill."
+        image="/image/bell-tower.jpg"
       />
       <About />
       <Pillars />

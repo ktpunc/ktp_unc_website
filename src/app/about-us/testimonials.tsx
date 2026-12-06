@@ -2,7 +2,6 @@
 
 import { useState } from "react";
 import Image from "next/image";
-import { AnimatePresence, motion } from "framer-motion";
 import { ChevronLeft, ChevronRight } from "lucide-react";
 import { cn } from "@/lib/utils";
 
@@ -61,100 +60,75 @@ export default function Testimonials() {
           <div className="section-divider-center" />
         </div>
 
-        <div className="surface-hover-quote hidden overflow-hidden rounded-[2rem] border border-slate-200 bg-[linear-gradient(180deg,#ffffff_0%,#f8fbfe_100%)] shadow-[0_18px_44px_rgba(15,23,42,0.06)] md:grid md:grid-cols-[320px_minmax(0,1fr)]">
-          <div className="relative min-h-[360px] overflow-hidden bg-slate-100">
-            <AnimatePresence mode="wait">
-              <motion.div
-                key={currentTestimonial.imageUrl}
-                initial={{ opacity: 0.15, scale: 1.02 }}
-                animate={{ opacity: 1, scale: 1 }}
-                exit={{ opacity: 0.15, scale: 0.99 }}
-                transition={{ duration: 0.3, ease: "easeInOut" }}
-                className="relative h-full w-full"
-              >
-                <Image
-                  src={currentTestimonial.imageUrl}
-                  alt={currentTestimonial.name}
-                  fill
-                  sizes="320px"
-                  className="object-cover"
-                  draggable={false}
-                  priority
-                />
-              </motion.div>
-            </AnimatePresence>
+        <div className="hidden gap-12 md:grid md:grid-cols-[300px_minmax(0,1fr)] md:items-center">
+          <div className="relative min-h-[360px] overflow-hidden rounded-xl bg-slate-100">
+            <div
+              key={currentTestimonial.imageUrl}
+              className="animate-fade-in relative h-full w-full"
+            >
+              <Image
+                src={currentTestimonial.imageUrl}
+                alt={currentTestimonial.name}
+                fill
+                sizes="320px"
+                className="object-cover"
+                draggable={false}
+              />
+            </div>
           </div>
 
-          <div className="flex min-h-[360px] flex-col justify-between p-10">
-            <AnimatePresence mode="wait">
-              <motion.div
-                key={currentTestimonial.name}
-                initial={{ opacity: 0, y: 8 }}
-                animate={{ opacity: 1, y: 0 }}
-                exit={{ opacity: 0, y: -8 }}
-                transition={{ duration: 0.25, ease: "easeInOut" }}
-                className="flex h-full flex-col"
-              >
-                <p className="max-w-2xl text-[1.08rem] leading-8 text-slate-600">
-                  {currentTestimonial.description}
-                </p>
+          <div className="flex flex-col justify-center">
+            <div
+              key={currentTestimonial.name}
+              className="animate-fade-in flex h-full flex-col"
+            >
+              <p className="max-w-2xl text-2xl font-medium leading-relaxed text-navy">
+                {currentTestimonial.description}
+              </p>
 
-                <div className="mt-auto border-t border-slate-100 pt-6">
-                  <h3 className="text-2xl font-black tracking-tight text-navy">
-                    {currentTestimonial.name}
-                  </h3>
-                  <p className="mt-1 text-sm font-semibold uppercase tracking-[0.14em] text-slate-400">
-                    {currentTestimonial.title}
-                  </p>
-                </div>
-              </motion.div>
-            </AnimatePresence>
+              <div className="mt-8 border-t-2 border-navy pt-5">
+                <h3 className="text-2xl font-black tracking-tight text-navy">
+                  {currentTestimonial.name}
+                </h3>
+                <p className="mt-1 text-sm font-semibold uppercase tracking-[0.14em] text-slate-400">
+                  {currentTestimonial.title}
+                </p>
+              </div>
+            </div>
           </div>
         </div>
 
         <div className="mx-auto max-w-sm md:hidden">
-          <div className="surface-hover-quote overflow-hidden rounded-[1.8rem] border border-slate-200 bg-white shadow-[0_18px_40px_rgba(15,23,42,0.06)]">
-            <div className="aspect-[1/1] overflow-hidden bg-slate-100">
-              <AnimatePresence mode="wait">
-                <motion.div
-                  key={currentTestimonial.imageUrl}
-                  initial={{ opacity: 0 }}
-                  animate={{ opacity: 1 }}
-                  exit={{ opacity: 0 }}
-                  transition={{ duration: 0.28, ease: "easeInOut" }}
-                  className="relative h-full w-full"
-                >
-                  <Image
-                    src={currentTestimonial.imageUrl}
-                    alt={currentTestimonial.name}
-                    width={420}
-                    height={420}
-                    className="h-full w-full object-cover"
-                    draggable={false}
-                    priority
-                  />
-                </motion.div>
-              </AnimatePresence>
+          <div className="">
+            <div className="aspect-[1/1] overflow-hidden rounded-xl bg-slate-100">
+              <div
+                key={currentTestimonial.imageUrl}
+                className="animate-fade-in relative h-full w-full"
+              >
+                <Image
+                  src={currentTestimonial.imageUrl}
+                  alt={currentTestimonial.name}
+                  width={420}
+                  height={420}
+                  className="h-full w-full object-cover"
+                  draggable={false}
+                />
+              </div>
             </div>
 
-            <div className="p-6">
-              <AnimatePresence mode="wait">
-                <motion.div
-                  key={currentTestimonial.name}
-                  initial={{ opacity: 0, y: 6 }}
-                  animate={{ opacity: 1, y: 0 }}
-                  exit={{ opacity: 0, y: -6 }}
-                  transition={{ duration: 0.25, ease: "easeInOut" }}
-                >
-                  <p className="text-sm leading-7 text-slate-600">
-                    {currentTestimonial.description}
-                  </p>
-                  <div className="mt-5">
-                    <h3 className="text-base font-bold text-navy">{currentTestimonial.name}</h3>
-                    <p className="text-sm text-slate-500">{currentTestimonial.title}</p>
-                  </div>
-                </motion.div>
-              </AnimatePresence>
+            <div className="pt-6">
+              <div
+                key={currentTestimonial.name}
+                className="animate-fade-in"
+              >
+                <p className="text-sm leading-7 text-slate-600">
+                  {currentTestimonial.description}
+                </p>
+                <div className="mt-5">
+                  <h3 className="text-base font-bold text-navy">{currentTestimonial.name}</h3>
+                  <p className="text-sm text-slate-500">{currentTestimonial.title}</p>
+                </div>
+              </div>
             </div>
           </div>
         </div>
@@ -163,7 +137,7 @@ export default function Testimonials() {
           <button
             onClick={handlePrevious}
             aria-label="Previous testimonial"
-            className="flex h-11 w-11 items-center justify-center rounded-full border border-slate-200 bg-white text-slate-600 shadow-sm transition-all duration-200 hover:-translate-y-0.5 hover:border-blue/25 hover:text-navy"
+            className="flex h-11 w-11 items-center justify-center rounded-full border border-slate-200 bg-white text-slate-600 transition-colors duration-200 hover:border-navy hover:text-navy"
           >
             <ChevronLeft className="h-5 w-5" />
           </button>
@@ -187,7 +161,7 @@ export default function Testimonials() {
           <button
             onClick={handleNext}
             aria-label="Next testimonial"
-            className="flex h-11 w-11 items-center justify-center rounded-full border border-slate-200 bg-white text-slate-600 shadow-sm transition-all duration-200 hover:-translate-y-0.5 hover:border-blue/25 hover:text-navy"
+            className="flex h-11 w-11 items-center justify-center rounded-full border border-slate-200 bg-white text-slate-600 transition-colors duration-200 hover:border-navy hover:text-navy"
           >
             <ChevronRight className="h-5 w-5" />
           </button>

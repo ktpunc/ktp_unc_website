@@ -27,7 +27,7 @@ export default function MembersSection() {
             {["Tailgates", "Formals", "Late-night hangs"].map((label) => (
               <span
                 key={label}
-                className="rounded-full border border-blue/15 bg-white px-4 py-2 text-sm font-semibold text-navy shadow-[0_10px_25px_rgba(75,156,211,0.08)]"
+                className="rounded-full border border-slate-200 bg-white px-4 py-2 text-sm font-semibold text-navy"
               >
                 {label}
               </span>

@@ -29,7 +29,7 @@ const Class2029 = dynamic(() => import("./gen_body_2029"), {
 function MembersPanelFallback() {
   return (
     <div
-      className="flex min-h-[280px] items-center justify-center rounded-2xl border border-dashed border-slate-200 bg-slate-50/80 text-sm text-slate-500"
+      className="flex min-h-[280px] items-center justify-center text-sm text-slate-500"
       aria-busy="true"
     >
       Loading members…

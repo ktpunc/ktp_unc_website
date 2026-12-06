@@ -316,7 +316,6 @@ img, video {
   transform: translate3d(0, 28px, 0) scale(0.92) rotate(4deg);
   filter: blur(4px);
   animation: hero-letter-flow 0.9s cubic-bezier(0.2, 0.9, 0.18, 1) forwards;
-  will-change: transform, opacity, filter;
 }
 
 .hero-panel-in {
@@ -324,11 +323,11 @@ img, video {
   transform: translate3d(0, 24px, 0);
   filter: blur(4px);
   animation: hero-panel-rise 0.9s cubic-bezier(0.2, 0.9, 0.18, 1) forwards;
-  will-change: transform, opacity;
 }
 
 .hero-glow-drift {
   animation: hero-glow-drift 12s ease-in-out infinite;
+  will-change: transform;
 }
 
 .hero-glow-drift-delayed {
@@ -380,7 +379,6 @@ img, video {
 .hero-photo-card {
   opacity: 0;
   animation: hero-card-rise 0.8s cubic-bezier(0.2, 0.9, 0.18, 1) forwards;
-  will-change: transform, opacity;
 }
 
 .hero-photo-card-float {
@@ -413,13 +411,30 @@ img, video {
   50% { transform: translateY(-10px); }
 }
 
+/* ── Fanned photo tiles (image-tiles.tsx, image-tiles-vertical.tsx) ── */
+.fan-tile {
+  transform: translate(var(--x), var(--y)) rotate(var(--r));
+  transition: transform 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+  /* fill "backwards" only, so the :hover transition still applies once the entrance ends */
+  animation: fan-tile-in 0.8s cubic-bezier(0.34, 1.4, 0.64, 1) backwards;
+}
+.fan-tile:hover {
+  transform: translate(var(--hx), var(--hy)) rotate(var(--hr));
+}
+
+@keyframes fan-tile-in {
+  from {
+    opacity: 0;
+    transform: translate(0, 0) rotate(0deg);
+  }
+}
+
 /* ── Mobile: simplify hero animations (no blur, cheaper transforms) ── */
 @media (max-width: 1023px) {
   .hero-flow-letter {
     transform: translate3d(0, 16px, 0);
     filter: none;
     animation: hero-letter-flow-mobile 0.6s ease-out forwards;
-    will-change: transform, opacity;
   }
 
   .hero-panel-in {
@@ -486,5 +501,10 @@ img, video {
     opacity: 1 !important;
     transform: none !important;
     filter: none !important;
+  }
+
+  .fan-tile {
+    animation: none;
+    transition: none;
   }
 }

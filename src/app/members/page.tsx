@@ -19,15 +19,15 @@ export default function MembersPage() {
     <>
       <Navbar />
       <PageHero
-        eyebrow="Our Chapter"
+        eyebrow="Eta Chapter"
         title="Meet the Chapter"
-        description="Our members come from all kinds of majors and backgrounds, brought together by a shared interest in technology and a community that genuinely supports each other."
-        image="/image/building2.jpg"
+        description="Current members, the executive board, and alumni."
+        image="/image/wilson-library.jpg"
       />
 
-      <div className="bg-[linear-gradient(180deg,#ffffff_0%,#f7fbff_100%)] py-8">
+      <div className="bg-white pt-10">
         <div className="mx-auto max-w-[96rem] px-4 sm:px-6">
-          <div className="surface-hover-glow mx-auto w-full max-w-fit rounded-[1.75rem] border border-slate-200 bg-white px-3 py-3 shadow-[0_18px_44px_rgba(15,23,42,0.06)]">
+          <div className="mx-auto w-full max-w-fit">
             <p className="mb-3 text-center text-[0.7rem] font-semibold uppercase tracking-[0.2em] text-slate-400">
               Browse the Chapter
             </p>
@@ -39,7 +39,7 @@ export default function MembersPage() {
                     onClick={() => setActive(tab)}
                     className={`flex-shrink-0 rounded-full px-3 py-2 text-xs font-semibold transition-all duration-200 sm:px-4 sm:py-2.5 sm:text-sm md:px-5 ${
                       active === tab
-                        ? "bg-navy text-white shadow-[0_8px_20px_rgba(47,100,147,0.22)]"
+                        ? "bg-navy text-white"
                         : "text-slate-500 hover:bg-white hover:text-navy"
                     }`}
                   >
@@ -52,9 +52,9 @@ export default function MembersPage() {
         </div>
       </div>
 
-      <div className="min-h-screen bg-[linear-gradient(180deg,#f7fbff_0%,#eff6fc_100%)]">
+      <div className="min-h-screen bg-white">
         <div className="mx-auto max-w-[96rem] px-6 py-12">
-          <div className="surface-hover-float rounded-[2rem] border border-slate-200 bg-white p-6 shadow-[0_18px_44px_rgba(15,23,42,0.06)] md:p-8">
+          <div>
           <MembersTabPanels active={active} />
           </div>
         </div>

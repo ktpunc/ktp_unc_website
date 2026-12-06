@@ -9,7 +9,7 @@ export default function RecruitmentPage() {
         eyebrow="Recruitment"
         title="Spring 2027 Recruitment"
         description="Applications are currently closed. Explore eligibility and stay tuned for Spring 2027 recruitment dates, events, and application details."
-        image="/image/wilson.jpg"
+        image="/image/well.jpg"
       />
       <Schedule />
       <Footer />

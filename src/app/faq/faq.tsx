@@ -126,15 +126,12 @@ export default function FAQ() {
   );
 
   return (
-    <section className="relative overflow-hidden bg-slate-50 pb-20 pt-8 min-h-screen">
-      <div className="absolute inset-x-0 top-0 h-72 bg-gradient-to-b from-blue-pale via-white to-transparent" />
-      <div className="absolute -top-24 right-0 h-64 w-64 rounded-full bg-blue/10 blur-3xl" />
-      <div className="absolute top-56 -left-16 h-52 w-52 rounded-full bg-navy/5 blur-3xl" />
+    <section className="relative bg-white pb-20 pt-14 min-h-screen">
 
       <div className="relative mx-auto max-w-6xl px-6">
         <div className="grid gap-8 lg:grid-cols-[300px_minmax(0,1fr)]">
           <aside className="space-y-5 lg:sticky lg:top-24 lg:self-start lg:max-h-[calc(100vh-6rem)] lg:overflow-y-auto">
-            <div className="surface-hover-sheen rounded-2xl border border-slate-200/80 bg-white p-5 shadow-[0_20px_60px_rgba(15,23,42,0.05)]">
+            <div>
               <p className="text-sm font-semibold uppercase tracking-[0.14em] text-slate-400">
                 Browse FAQ
               </p>
@@ -183,14 +180,11 @@ export default function FAQ() {
 
             </div>
 
-            <div className="surface-hover-glow rounded-2xl border border-slate-200/80 bg-white p-5 shadow-[0_20px_60px_rgba(15,23,42,0.05)]">
+            <div className="border-t-2 border-navy pt-5">
               <p className="text-sm font-semibold text-navy">Quick facts</p>
               <div className="mt-4 space-y-3">
                 {quickFacts.map(({ label, value }) => (
-                  <div
-                    key={label}
-                    className="surface-hover-chip rounded-2xl border border-slate-200 bg-slate-50 px-4 py-4"
-                  >
+                  <div key={label} className="border-b border-slate-200 pb-3">
                     <p className="text-xs font-semibold uppercase tracking-[0.14em] text-slate-400">
                       {label}
                     </p>
@@ -205,8 +199,8 @@ export default function FAQ() {
             ref={ref}
             className={`reveal ${inView ? "visible" : ""}`}
           >
-            <div className="surface-hover-float rounded-2xl border border-slate-200/80 bg-white p-5 shadow-[0_20px_60px_rgba(15,23,42,0.08)] md:p-6">
-              <div className="mb-5 rounded-2xl bg-slate-50 px-5 py-4">
+            <div>
+              <div className="mb-8">
                 <p className="text-sm font-semibold text-navy">Frequently asked questions</p>
                 <p className="mt-1 text-sm leading-6 text-slate-500">
                   Questions are grouped by topic below, and the filter panel stays visible while you browse.
@@ -214,7 +208,7 @@ export default function FAQ() {
               </div>
 
               {groupedFaqs.length === 0 ? (
-                <div className="rounded-2xl border border-dashed border-slate-200 bg-slate-50 px-5 py-10 text-center">
+                <div className="py-10">
                   <p className="text-sm font-semibold text-navy">Still have a question?</p>
                   <p className="mt-2 text-sm leading-6 text-slate-600">
                     Email{" "}
@@ -242,25 +236,21 @@ export default function FAQ() {
                         <div className="h-px flex-1 bg-slate-100" />
                       </div>
 
-                      <div className="space-y-3">
+                      <div className="border-t border-slate-200">
                         {group.items.map((item) => {
                           const isOpen = open === item.id;
 
                           return (
                             <div
                               key={item.id}
-                              className={`surface-hover-rail rounded-2xl border transition-all duration-300 ${
-                                isOpen
-                                  ? "border-blue/40 bg-blue-pale/40 shadow-card"
-                                  : "border-slate-200 bg-white hover:border-blue/30 hover:bg-slate-50/80"
-                              }`}
+                              className="border-b border-slate-200"
                             >
                               <button
                                 type="button"
                                 onClick={() => setOpen(isOpen ? null : item.id)}
                                 aria-expanded={isOpen}
                                 aria-controls={`faq-panel-${item.id}`}
-                                className="flex w-full items-start gap-4 px-5 py-5 text-left md:px-6"
+                                className="flex w-full items-start gap-4 py-5 text-left"
                               >
                                 <span className="flex-1">
                                   <span className="block text-base font-semibold leading-7 text-navy md:text-lg">
@@ -289,7 +279,7 @@ export default function FAQ() {
                                 }`}
                               >
                                 <div className="overflow-hidden">
-                                  <p className="px-5 pb-5 text-sm leading-7 text-slate-600 md:px-6 md:pb-6 md:text-base">
+                                  <p className="pb-6 pr-14 text-sm leading-7 text-slate-600 md:text-base">
                                     {item.a}
                                   </p>
                                 </div>
@@ -304,7 +294,7 @@ export default function FAQ() {
               )}
             </div>
 
-            <div className="surface-hover-glow mt-6 rounded-[1.5rem] border border-blue/15 bg-blue-pale/45 px-5 py-5 md:px-6">
+            <div className="mt-10 border-t-2 border-navy pt-5">
               <p className="text-sm font-semibold text-navy">Still have a question?</p>
               <p className="mt-1 text-sm leading-6 text-slate-600">
                 Email{" "}

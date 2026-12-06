@@ -7,37 +7,54 @@ import accentureLogo from "../../ASSETS/Accenture Logo.png";
 import wellsFargoLogo from "../../ASSETS/Wells Fargo.png";
 import qualcommLogo from "../../ASSETS/Qualcomm.png";
 import lockheedLogo from "../../ASSETS/Lockheed.png";
-const simpleIcons = require("simple-icons/icons.json");
+import {
+  siApple,
+  siAtlassian,
+  siBankofamerica,
+  siCloudflare,
+  siDatadog,
+  siGoogle,
+  siHeadspace,
+  siInstagram,
+  siMeta,
+  siMlb,
+  siMongodb,
+  siNike,
+  siPaypal,
+  siRedhat,
+  siUber,
+  type SimpleIcon,
+} from "simple-icons";
 
 const companies = [
-  { name: "Meta", domain: "meta.com", iconTitle: "Meta", className: "h-10" },
+  { name: "Meta", domain: "meta.com", icon: siMeta, className: "h-10" },
   { name: "Amazon", domain: "amazon.com", className: "h-10" },
   { name: "Microsoft", domain: "microsoft.com", className: "h-10" },
   { name: "JPMorgan Chase", domain: "jpmorganchase.com", className: "h-8" },
-  { name: "Bank of America", domain: "bankofamerica.com", iconTitle: "Bank of America", className: "h-9" },
+  { name: "Bank of America", domain: "bankofamerica.com", icon: siBankofamerica, className: "h-9" },
   { name: "Bain & Company", domain: "bain.com", className: "h-10" },
   { name: "Morgan Stanley", domain: "morganstanley.com", className: "h-8" },
   { name: "BCG", domain: "bcg.com", className: "h-10" },
   { name: "Oliver Wyman", domain: "oliverwyman.com", className: "h-9" },
   { name: "OpenAI", domain: "openai.com", className: "h-10" },
   { name: "Oracle", domain: "oracle.com", className: "h-8" },
-  { name: "Google", domain: "google.com", iconTitle: "Google", className: "h-9" },
-  { name: "Cloudflare", domain: "cloudflare.com", iconTitle: "Cloudflare", className: "h-9" },
-  { name: "Nike", domain: "nike.com", iconTitle: "Nike", className: "h-10" },
+  { name: "Google", domain: "google.com", icon: siGoogle, className: "h-9" },
+  { name: "Cloudflare", domain: "cloudflare.com", icon: siCloudflare, className: "h-9" },
+  { name: "Nike", domain: "nike.com", icon: siNike, className: "h-10" },
   { name: "Pendo", domain: "pendo.io", className: "h-9" },
-  { name: "Apple", domain: "apple.com", iconTitle: "Apple", className: "h-10" },
-  { name: "MongoDB", domain: "mongodb.com", iconTitle: "MongoDB", className: "h-10" },
-  { name: "Headspace", domain: "headspace.com", iconTitle: "Headspace", className: "h-10" },
+  { name: "Apple", domain: "apple.com", icon: siApple, className: "h-10" },
+  { name: "MongoDB", domain: "mongodb.com", icon: siMongodb, className: "h-10" },
+  { name: "Headspace", domain: "headspace.com", icon: siHeadspace, className: "h-10" },
   { name: "Agave", domain: "agaveapi.com", className: "h-9" },
   { name: "CLEAR", domain: "clearme.com", className: "h-8" },
-  { name: "Uber", domain: "uber.com", iconTitle: "Uber", className: "h-10" },
-  { name: "Instagram", domain: "instagram.com", iconTitle: "Instagram", className: "h-9" },
-  { name: "Atlassian", domain: "atlassian.com", iconTitle: "Atlassian", className: "h-10" },
-  { name: "Datadog", domain: "datadoghq.com", iconTitle: "Datadog", className: "h-10" },
+  { name: "Uber", domain: "uber.com", icon: siUber, className: "h-10" },
+  { name: "Instagram", domain: "instagram.com", icon: siInstagram, className: "h-9" },
+  { name: "Atlassian", domain: "atlassian.com", icon: siAtlassian, className: "h-10" },
+  { name: "Datadog", domain: "datadoghq.com", icon: siDatadog, className: "h-10" },
   { name: "Plaid", domain: "plaid.com", className: "h-9" },
-  { name: "MLB", domain: "mlb.com", iconTitle: "MLB", className: "h-10" },
-  { name: "Red Hat", domain: "redhat.com", iconTitle: "Red Hat", className: "h-10" },
-  { name: "PayPal", domain: "paypal.com", iconTitle: "PayPal", className: "h-9" },
+  { name: "MLB", domain: "mlb.com", icon: siMlb, className: "h-10" },
+  { name: "Red Hat", domain: "redhat.com", icon: siRedhat, className: "h-10" },
+  { name: "PayPal", domain: "paypal.com", icon: siPaypal, className: "h-9" },
   { name: "IBM", domain: "ibm.com", className: "h-10" },
   { name: "Accenture", asset: accentureLogo, className: "h-10" },
   { name: "Wells Fargo", asset: wellsFargoLogo, className: "h-10" },
@@ -45,27 +62,16 @@ const companies = [
   { name: "Lockheed Martin", asset: lockheedLogo, className: "h-9" },
 ];
 
-type SimpleIcon = {
-  title: string;
-  slug: string;
-  hex: string;
-  path?: string;
-};
-
-const iconMap = new Map(
-  (simpleIcons as SimpleIcon[]).map((icon) => [icon.title.toLowerCase(), icon])
-);
-
 function CompanyLogo({
   name,
   domain,
-  iconTitle,
+  icon,
   asset,
   className,
 }: {
   name: string;
   domain?: string;
-  iconTitle?: string;
+  icon?: SimpleIcon;
   asset?: any;
   className: string;
 }) {
@@ -79,9 +85,7 @@ function CompanyLogo({
     );
   }
 
-  const icon = iconMap.get((iconTitle ?? name).toLowerCase());
-
-  if (icon?.path) {
+  if (icon) {
     return (
       <svg
         viewBox="0 0 24 24"
@@ -122,9 +126,9 @@ export default function Companies() {
             <div className="section-divider-center" />
           </div>
 
-          <div className="rounded-[2rem] border border-white/80 bg-white/65 px-6 py-8 shadow-[0_18px_44px_rgba(15,23,42,0.06)] backdrop-blur-sm md:px-10">
+          <div className="pt-2">
             <div className="flex flex-wrap items-center justify-center gap-x-10 gap-y-8 md:gap-x-14 md:gap-y-10">
-              {companies.map(({ name, domain, iconTitle, asset, className }) => (
+              {companies.map(({ name, domain, icon, asset, className }) => (
                 <Tooltip key={name}>
                   <TooltipTrigger asChild>
                     <button
@@ -135,7 +139,7 @@ export default function Companies() {
                         <CompanyLogo
                           name={name}
                           domain={domain}
-                          iconTitle={iconTitle}
+                          icon={icon}
                           asset={asset}
                           className={className}
                         />

@@ -22,7 +22,7 @@ const greekLetterMap: Record<string, string> = {
 export default function AlumniList() {
   return (
     <section className="space-y-8">
-      <div className="surface-hover-glow rounded-[2rem] border border-slate-200 bg-white/80 p-6 shadow-card md:p-8">
+      <div>
         <span className="eyebrow">KTP Alumni Network</span>
         <h2 className="text-3xl font-black text-navy md:text-4xl">Past alumni</h2>
         <p className="mt-3 max-w-3xl text-sm leading-relaxed text-slate-600 md:text-base">
@@ -30,16 +30,16 @@ export default function AlumniList() {
         </p>
       </div>
 
-      <div className="grid grid-cols-1 gap-5 lg:grid-cols-2 xl:grid-cols-3">
+      <div className="grid grid-cols-1 gap-x-10 gap-y-12 pt-4 lg:grid-cols-2 xl:grid-cols-3">
         {Object.entries(alumniData).map(([group, names]) => (
           <div
             key={group}
-            className="surface-hover-rail overflow-hidden rounded-[1.6rem] border border-slate-200 bg-white shadow-card"
+            className="border-t-2 border-navy pt-5"
           >
-            <div className="border-b border-slate-100 bg-slate-50/80 px-5 py-4">
+            <div>
               <div className="flex items-center gap-3">
-                <div className="flex h-11 w-11 items-center justify-center rounded-2xl bg-navy text-white shadow-sm">
-                  <span className="text-lg font-semibold leading-none">
+                <div className="flex h-11 min-w-11 items-center justify-center text-navy">
+                  <span className="text-2xl font-semibold leading-none">
                     {group === "Founders" ? "ΚΘΠ" : greekLetterMap[group] ?? group}
                   </span>
                 </div>
@@ -49,12 +49,12 @@ export default function AlumniList() {
               </div>
             </div>
 
-            <div className="p-5">
+            <div className="pt-4">
               <div className="flex flex-wrap gap-2">
                 {names.map((name) => (
                   <span
                     key={name}
-                    className="surface-hover-chip rounded-full border border-slate-200 bg-white px-3 py-2 text-sm font-medium text-slate-600"
+                    className="rounded-full bg-slate-100 px-3 py-1.5 text-sm font-medium text-slate-600"
                   >
                     {name}
                   </span>

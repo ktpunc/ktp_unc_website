@@ -6,15 +6,13 @@ export default function AboutUs() {
   const { ref, inView } = useInView();
 
   return (
-    <section className="overflow-x-hidden bg-[linear-gradient(180deg,#ffffff_0%,#f8fbfe_100%)] pb-20 pt-10">
+    <section className="overflow-x-hidden bg-white pb-20 pt-16">
       <div className="max-w-6xl mx-auto px-6">
         <div
           ref={ref}
           className={`grid grid-cols-1 gap-12 lg:grid-cols-[0.92fr_1.08fr] lg:items-start reveal ${inView ? "visible" : ""}`}
         >
           <div className="relative mx-auto w-full max-w-[33rem]">
-            <div className="absolute -left-5 top-8 hidden h-24 w-24 rounded-full bg-blue/10 blur-3xl lg:block" />
-            <div className="absolute -right-4 bottom-0 hidden h-32 w-32 rounded-full bg-blue-light/10 blur-3xl lg:block" />
             <ImageTilesVertical
               topLeftImage="/about-us/image1.JPG"
               topRightImage="/about-us/image3.jpg"
@@ -23,7 +21,7 @@ export default function AboutUs() {
             />
           </div>
 
-          <div className="surface-hover-sheen rounded-2xl border border-slate-200 bg-white p-7 shadow-[0_18px_44px_rgba(15,23,42,0.06)] md:p-8">
+          <div className="lg:pt-4">
             <span className="eyebrow">Who We Are</span>
             <h2 className="text-3xl font-black tracking-tight text-navy md:text-4xl">
               UNC&apos;s first co-ed professional technology fraternity.

@@ -81,8 +81,8 @@ export default function MemberGrid({ members }: MemberGridProps) {
           <MemberLink
             href={member.linkedin}
           >
-            <div className="member-card-hover overflow-hidden rounded-[1.6rem] border border-white/80 bg-[linear-gradient(180deg,#ffffff_0%,#f8fbfe_100%)] shadow-[0_16px_40px_rgba(15,23,42,0.08)] ring-1 ring-slate-200/70">
-              <div className="relative mx-4 mt-4 aspect-[4/4.2] overflow-hidden rounded-[1.25rem]">
+            <div>
+              <div className="relative aspect-[4/4.2] overflow-hidden rounded-[1.25rem]">
                 <Image
                   src={member.image}
                   alt={member.name}
@@ -109,7 +109,7 @@ export default function MemberGrid({ members }: MemberGridProps) {
                 </div>
               </div>
 
-              <div className="space-y-1.5 px-5 pb-5 pt-4">
+              <div className="space-y-1 px-1 pt-3">
                 <p className="text-base font-bold leading-snug tracking-tight text-navy transition-colors duration-200 group-hover:text-blue">
                   {member.name}
                 </p>
